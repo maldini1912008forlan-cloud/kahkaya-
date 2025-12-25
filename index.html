@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كحكاية | لكل قطمة حكاية</title>
+  <style>
+    :root{
+      --silver:#cfd3d6;
+      --dark:#2b2b2b;
+      --muted:#6f6f6f;
+      --card:#f5f6f7;
+    }
+    *{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans Arabic",Tahoma;}
+    body{margin:0;background:linear-gradient(180deg,#ffffff, #eef0f2);color:var(--dark);}    
+    .container{max-width:1100px;margin:auto;padding:24px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0;}
+    .brand h1{margin:0;font-size:36px;letter-spacing:.5px}
+    .brand p{margin:6px 0 0;color:var(--muted)}
+    .badge{background:linear-gradient(135deg,#fff, var(--silver));border:1px solid #e5e7ea;border-radius:999px;padding:10px 18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;margin-top:12px}
+    .hero-card{background:var(--card);border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+    .hero h2{margin:0 0 10px;font-size:28px}
+    .hero p{margin:0;color:#555;line-height:1.8}
+    .cta{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{border-radius:14px;padding:12px 18px;border:1px solid #dfe3e6;background:#fff;cursor:pointer;font-weight:600}
+    .btn.primary{background:linear-gradient(135deg,#fff, var(--silver))}
+    section{margin-top:36px}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+    .section-title h3{margin:0;font-size:22px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+    .card{background:#fff;border-radius:18px;padding:16px;border:1px solid #edf0f3}
+    .item{display:flex;justify-content:space-between;gap:10px;align-items:center}
+    .item b{font-weight:700}
+    .price{font-weight:800}
+    .muted{color:var(--muted)}
+    footer{margin:48px 0 12px;text-align:center;color:#777}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>كحكاية</h1>
+        <p>لكل قطمة حكاية</p>
+      </div>
+      <div class="badge">هوية فضية • Premium</div>
+    </header><div class="hero">
+  <div class="hero-card">
+    <h2>منتجاتنا</h2>
+    <p>نقدم تشكيلة مختارة من الكحك والبسكويت والحلويات الشرقية بجودة عالية وطعم يحكي حكاية.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://wa.me/" target="_blank">اطلب عبر واتساب</a>
+      <a class="btn" href="#products">استعرض الأصناف</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <p class="muted">*الأسعار بالجنيه المصري وقابلة للتحديث</p>
+  </div>
+</div>
+
+<section id="products">
+  <div class="section-title"><h3>الأصناف والأسعار</h3></div>
+  <div class="grid">
+    <div class="card">
+      <div class="item"><b>بسكويت زبدة فانيليا</b><span class="price">210</span></div>
+      <div class="item"><b>بسكويت زبدة شوكولاتة</b><span class="price">210</span></div>
+      <div class="item"><b>بسكويت زبدة نسكافيه</b><span class="price">210</span></div>
+      <div class="item"><b>بسكويت قهوة</b><span class="price">330</span></div>
+      <div class="item"><b>بسكويت قرفة</b><span class="price">250</span></div>
+      <div class="item"><b>بسكويت ميلكا</b><span class="price">300</span></div>
+    </div>
+    <div class="card">
+      <div class="item"><b>كحك سادة</b><span class="price">220</span></div>
+      <div class="item"><b>كحك عجوة</b><span class="price">220</span></div>
+      <div class="item"><b>كحك ملبن</b><span class="price">220</span></div>
+      <div class="item"><b>كحك عين جمل</b><span class="price">260</span></div>
+    </div>
+    <div class="card">
+      <div class="item"><b>غريبة بالسمن البلدي</b><span class="price">450</span></div>
+      <div class="item"><b>بيتي فور فانيليا</b><span class="price">270</span></div>
+      <div class="item"><b>بيتي فور شوكولاتة</b><span class="price">270</span></div>
+    </div>
+    <div class="card">
+      <div class="item"><b>سابليه</b><span class="price">300</span></div>
+      <div class="item"><b>سابليه بنين</b><span class="price">350</span></div>
+      <div class="item"><b>تارت</b><span class="price">300</span></div>
+      <div class="item"><b>شوكولاتة روشيه</b><span class="price">400</span></div>
+      <div class="item"><b>شوكولاتة رافايلو</b><span class="price">400</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © كحكاية — لكل قطمة حكاية
+</footer>
+
+  </div>
+</body>
+        </html>
